@@ -6,7 +6,7 @@
 			"type": "single",
 			"description": "HI2",
 			"chips": [
-				{ "description": "HI2", "file":"/path/to/TOS 1.04/tos104us_fixed.HI2", "type":"27C256" }
+				{ "description": "HI2", "file":"/path/to/TOS 1.04/tos104us_fixed.HI2", "type":"27C256", "ce":"active_low" }
 			]
 		}
 	]
