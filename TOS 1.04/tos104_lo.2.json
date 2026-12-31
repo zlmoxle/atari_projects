@@ -6,7 +6,7 @@
 			"type": "single",
 			"description": "LO2",
 			"chips": [
-				{ "description": "LO0", "file":"/Users/mox/Downloads/TOS 1.04/tos104us_fixed.LO2", "type":"27C256" }
+				{ "description": "LO0", "file":"/path/to/TOS 1.04/tos104us_fixed.LO2", "type":"27C256" }
 			]
 		}
 	]
