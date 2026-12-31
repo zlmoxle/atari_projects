@@ -6,7 +6,7 @@
 			"type": "multi",
 			"description": "LO0,1 via flying lead",
 			"chips": [
-				{ "description": "LO0", "file":"/path/to/TOS 1.04/tos104us_fixed.LO0", "type":"27C256" },
+				{ "description": "LO0", "file":"/path/to/TOS 1.04/tos104us_fixed.LO0", "type":"27C256", "ce":"active_low" },
 				{ "description": "LO1", "file":"/path/to/TOS 1.04/tos104us_fixed.LO1", "type":"27C256", "oe":"ignore", "ce":"active_low" }
 			]
 		}
