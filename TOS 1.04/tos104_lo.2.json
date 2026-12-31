@@ -1,0 +1,13 @@
+{
+	"version":1,
+	"description":"TOS1.04_LO2",
+	"chip_sets": [
+		{
+			"type": "single",
+			"description": "LO2",
+			"chips": [
+				{ "description": "LO0", "file":"/Users/mox/Downloads/TOS 1.04/tos104us_fixed.LO2", "type":"27C256" }
+			]
+		}
+	]
+}

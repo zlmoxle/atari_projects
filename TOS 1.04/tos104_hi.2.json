@@ -1,0 +1,13 @@
+{
+	"version":1,
+	"description":"TOS1.04_HI",
+	"chip_sets": [
+		{
+			"type": "single",
+			"description": "HI2",
+			"chips": [
+				{ "description": "HI2", "file":"/Users/mox/Downloads/TOS 1.04/tos104us_fixed.HI2", "type":"27C256" }
+			]
+		}
+	]
+}

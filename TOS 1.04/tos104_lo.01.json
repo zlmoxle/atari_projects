@@ -1,0 +1,14 @@
+{
+	"version":1,
+	"description":"TOS1.04_LO_01",
+	"chip_sets": [
+		{
+			"type": "multi",
+			"description": "LO0-1 via leads",
+			"chips": [
+				{ "description": "LO0", "file":"/Users/mox/Downloads/TOS 1.04/tos104us_fixed.LO0", "type":"27C256" },
+				{ "description": "LO1", "file":"/Users/mox/Downloads/TOS 1.04/tos104us_fixed.LO1", "type":"27C256", "oe":"ignore", "ce":"active_low" }
+			]
+		}
+	]
+}
