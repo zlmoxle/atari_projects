@@ -22,7 +22,15 @@ There exists another Floppy IDC<->DIN adapter [[PIC](img/floppy_adapter2.png)], 
 YMMV, but here's what I did to install flashfloppy on it. Mine has the ARTERY 23F415 chip, so that's why I ref at415 below. Also, I have an old mac that's my daily driver,
 so I had to install dfu-utils via homebrew:
 
-* Connect the single pin to the one next to it in order to force the Gotek into bootloader mode.
+* Connect the single pin to the one next to it in order to force the Gotek into bootloader mode. Looks roughly like this:
+  ```
+   X <--Connect these two
+  .X <-/
+  ..
+  ..
+  ..
+  ```
+* Set the D0 jumper so that the machine sees this as Drive 0 (A:\), remove any other jumpers
 * Connect the Gotek USB to the computer USB
 * brew install dfutil
 * sudo dfu-util -a 0 -s 0x08000000:unprotect:force -D dfu/flashfloppy-at415-st105-3.44.dfu
