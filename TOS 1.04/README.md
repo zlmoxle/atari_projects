@@ -57,3 +57,5 @@ LO2
 LO1 <- removed, pin 20 connects to X1 on LO0
 LO0 <- don't install the header/jumper pins, as there's not enough clearance with the keyboard
 ```
+>[!NOTE]
+>Don't leave the USB connected when you boot. The ONEROM won't be fully booted/working. Ask me how I know.
