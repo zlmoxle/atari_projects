@@ -47,3 +47,13 @@ to emulate 3 for LO and HI.
 Steps I used, for my unreliable memory:
 1. Use the ONEROM Studio with the json files to build a firmware for each card. Save that firmware.
 2. Use the [ONEROM web][https://onerom.org/web/], Local firmware image. Program each ONEROM with the appropriate firmware file.
+
+For my 520ST, the ROM layout looks like this:
+```
+  HI2 <--this one is offset to the right a bit. Furthest toward the back of machine
+HI1 <- removed, pin 20 connects to X1 on HI0
+HI0
+LO2
+LO1 <- removed, pin 20 connects to X1 on LO0
+LO0 <- don't install the header/jumper pins, as there's not enough clearance with the keyboard
+```
