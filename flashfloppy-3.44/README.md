@@ -16,7 +16,7 @@ I'm using a Floppy IDC<->DIN connector board that I found via eBay. It was origi
 That board also needs a 5V input and has a micro-usb port for such. I would like to modify that to NOT require it via USB, but instead from a 5V source on the motherboard,
 passed through the case via a link and cable-tied to the floppy cable.
 
-There exists another Floppy IDC<->DIN adapter [[PIC](img/floppy_adapter2.png)], but that would interfere with the Ultrasatan Mini I have destined for the HDD port.
+There exists another Floppy IDC<->DIN adapter [[PIC](../img/floppy_adapter2.png)], but that would interfere with the Ultrasatan Mini I have destined for the HDD port.
 
 ## GOTEK install notes
 YMMV, but here's what I did to install flashfloppy on it. Mine has the ARTERY 23F415 chip, so that's why I ref at415 below. Also, I have an old mac that's my daily driver,
